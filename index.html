@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For You</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="screen intro-screen is-active" id="intro-screen">
+        <div class="snowfall" aria-hidden="true"></div>
+        <button class="glow-cta" id="open-gift" type="button">Tap here ❤️</button>
+      </section>
+
+      <section class="screen gift-screen" id="gift-screen">
+        <div class="gift-content">
+          <div class="carousel" aria-label="Memories carousel">
+            <div class="carousel-track" id="carousel-track">
+              <figure class="slide is-current">
+                <img src="assets/photo-1.png" alt="A shared video call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-2.png" alt="A quiet video call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-3.png" alt="A smiling video call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-4.png" alt="A playful video call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-5.jpg" alt="A drawn portrait memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-6.jpg" alt="A mirror selfie memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-7.jpg" alt="A travel call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-8.jpg" alt="A long call memory" />
+              </figure>
+              <figure class="slide">
+                <img src="assets/photo-9.jpg" alt="A laughing call memory" />
+              </figure>
+            </div>
+            <div class="carousel-dots" id="carousel-dots" aria-hidden="true"></div>
+          </div>
+
+          <section class="love-counter" aria-label="Love timer">
+            <p>I have loved you for:</p>
+            <div class="timer" id="timer">Loading...</div>
+          </section>
+
+          <p class="forever">I dont want this time to stop ever.</p>
+          <p class="missing-line">I miss you everyday, every moment. I just want to get out of the camera and be with you.</p>
+          <p class="message">
+            I want to fight with you, I want to eat with you, I want to travel with you, I want to gossip with you, I want to go shopping with you, I want to watch football and cricket matches with you, I want to cook for you, I want to give massages to you. I want to do everyyttthhing with you. <span>I WANT YOU. I NEED YOU. I LOVE YOU.</span>
+          </p>
+
+          <button class="music-toggle" id="music-toggle" type="button" aria-pressed="true">Music on</button>
+        </div>
+      </section>
+    </main>
+
+    <audio id="gift-audio" loop preload="auto">
+      <source src="assets/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="app.js"></script>
+  </body>
+</html>

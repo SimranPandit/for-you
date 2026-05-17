@@ -1,0 +1,4 @@
+.npm-cache/
+.vercel-home/
+.vercel/
+.DS_Store
